@@ -1,4 +1,4 @@
-# 🎓 CBSERP System - School Enterprise Resource Planning
+# 🎓 ERP System - School Enterprise Resource Planning
 
 A modern, full-stack School ERP (Enterprise Resource Planning) platform built with **React**, **Vite**, **Tailwind CSS**, **Node.js**, **Express**, and **MongoDB**. 
 
@@ -224,3 +224,4 @@ In local development, uploaded circulars and report cards are saved directly to 
 
 ## 📄 License
 This project is licensed under the [MIT License](LICENSE).
+# ERP-System-with-Cloud-Deployment
