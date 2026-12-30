@@ -2,7 +2,7 @@
 
 A web-based School ERP System designed to simplify school administration and provide students with easy access to their academic information through a centralized platform.
 
-## Project Highlights
+## ✨ Project Highlights
 
 - **Role-Based Access:** Separate access for Admin and Student.
 - **Student Management:** Manage student records and information.
@@ -12,7 +12,7 @@ A web-based School ERP System designed to simplify school administration and pro
 - **Announcements:** Share important school updates.
 - **Centralized Database:** Store and manage application data using MongoDB.
 
-## Application Screenshots
+## 📸 Application Screenshots
 
 ### Landing Page
 ![Landing Page](screenshots/landing page.png)
@@ -37,7 +37,7 @@ A web-based School ERP System designed to simplify school administration and pro
 ![Student Attendance Dashboard](screenshots/Student Attendance.png)
 ---
 
-## Technology Stack
+## 🛠️ Technology Stack
 
 - **Frontend:** React.js, Tailwind CSS, Vite
 - **Backend:** Node.js, Express.js
@@ -45,7 +45,7 @@ A web-based School ERP System designed to simplify school administration and pro
 - **ODM:** Mongoose
 - **Version Control:** Git and GitHub
 
-## Prerequisites
+## 📋 Prerequisites
 
 Make sure you have the following installed:
 - Node.js (LTS version)
@@ -53,12 +53,12 @@ Make sure you have the following installed:
 - MongoDB Atlas Account or local MongoDB 
 - Git
 
-## Local Installation & Setup
+## 🚀 Local Installation & Setup
 
 1. Clone the Repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd CBSERP_System-main
+- git clone YOUR_GITHUB_REPOSITORY_URL
+- cd CBSERP_System-main
 
 2. Configure MongoDB Atlas
 
@@ -70,18 +70,14 @@ cd CBSERP_System-main
 
 3. Configure Backend
 
-Navigate to the backend directory:
-
-cd backend
+- Navigate to the backend directory:
+-- cd backend
 npm install
-
-Create a .env file inside the backend folder.
-
-Add the required environment variables:
-
-PORT=5000
-MONGO_URI=your_mongodb_atlas_connection_string
-JWT_SECRET=your_secret_key
+- Create a .env file inside the backend folder.
+- Add the required environment variables:
+-- PORT=5000
+-- MONGO_URI=your_mongodb_atlas_connection_string
+-- JWT_SECRET=your_secret_key
 
 Replace the placeholder values with your actual configuration. Use the exact variable names expected by the application.
 
