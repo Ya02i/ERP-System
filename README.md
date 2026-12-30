@@ -15,7 +15,7 @@ A web-based School ERP System designed to simplify school administration and pro
 ## 📸 Application Screenshots
 
 ### Landing Page
-![Landing Page](screenshots/ landing page.png)
+![Landing Page](screenshots/landing%20page.png)
 
 ### Authentication
 ![Admin Login Page](screenshots/Admin Login.png)
