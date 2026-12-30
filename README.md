@@ -21,8 +21,8 @@ A web-based School ERP System designed to simplify school administration and pro
 ![Admin Login Page](screenshots/Admin%20Login.png)
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/Admin%20Dashboard1.png)
-![Admin Dashboard](screenshots/Admin%20Dashboard2.png)
+![Admin Dashboard](screenshots/Admin%20Dashboard.png)
+
 ### Student Management
 ![Student Records](screenshots/Admin%20Student%20Records.png)
 
