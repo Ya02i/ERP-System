@@ -18,23 +18,23 @@ A web-based School ERP System designed to simplify school administration and pro
 ![Landing Page](screenshots/landing%20page.png)
 
 ### Authentication
-![Admin Login Page](screenshots/Admin Login.png)
+![Admin Login Page](screenshots/Admin%20Login.png)
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/Admin Dashboard1.png)
-![Admin Dashboard](screenshots/Admin Dashboard2.png)
+![Admin Dashboard](screenshots/Admin%20Dashboard1.png)
+![Admin Dashboard](screenshots/Admin%20Dashboard2.png)
 ### Student Management
-![Student Records](screenshots/Admin Student Records.png)
+![Student Records](screenshots/Admin%20Student%20Records.png)
 
 ### Student Sign Up
-![Add New Student](screenshots/Student Sign up.png)
+![Add New Student](screenshots/Student%20Sign%20up.png)
 
 ### Student Dashboard
-![Student Dashboard](screenshots/Student Dashboard1.png)
-![Student Dashboard](screenshots/Student Dashboard2.png)
+![Student Dashboard](screenshots/Student%20Dashboard1.png)
+![Student Dashboard](screenshots/Student%20Dashboard2.png)
 
 ### Student Attendance Dashboard
-![Student Attendance Dashboard](screenshots/Student Attendance.png)
+![Student Attendance Dashboard](screenshots/Student%20Attendance.png)
 ---
 
 ## 🛠️ Technology Stack
