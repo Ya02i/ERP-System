@@ -30,8 +30,7 @@ A web-based School ERP System designed to simplify school administration and pro
 ![Add New Student](screenshots/Student%20Sign%20up.png)
 
 ### Student Dashboard
-![Student Dashboard](screenshots/Student%20Dashboard1.png)
-![Student Dashboard](screenshots/Student%20Dashboard2.png)
+![Student Dashboard](screenshots/Student%20Dashboard.png)
 
 ### Student Attendance Dashboard
 ![Student Attendance Dashboard](screenshots/Student%20Attendance.png)
