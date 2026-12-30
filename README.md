@@ -104,7 +104,7 @@ npm run dev
 
 The frontend and backend will run locally, while MongoDB Atlas will host the database.
 
-## Environment Variables
+## 🔐 Environment Variables
 
 Keep your environment variables and credentials private.
 - Configure your own MongoDB Atlas connection string.
