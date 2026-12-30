@@ -104,6 +104,26 @@ npm run dev
 
 The frontend and backend will run locally, while MongoDB Atlas will host the database.
 
+## ☁️ Vercel Deployment
+
+The application is deployed on Vercel using two separate projects connected to the same GitHub repository.
+
+### Backend Deployment
+- **Platform:** Vercel
+- **Root Directory:** `backend`
+- **Framework:** Express
+- Environment variables are configured through Vercel Project Settings.
+- API health endpoint: `https://your-backend-url.vercel.app/api/health`
+
+### Frontend Deployment
+- **Platform:** Vercel
+- **Root Directory:** `frontend`
+- **Framework:** Vite
+- **Build Command:** `npm run build`
+- **Output Directory:** `dist`
+- The `VITE_API_URL` environment variable connects the frontend to the deployed backend.
+
+
 ## 🔐 Environment Variables
 
 Keep your environment variables and credentials private.
