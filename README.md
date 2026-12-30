@@ -57,8 +57,9 @@ Make sure you have the following installed:
 
 1. Clone the Repository
 
-- git clone YOUR_GITHUB_REPOSITORY_URL
-- cd CBSERP_System-main
+git clone YOUR_GITHUB_REPOSITORY_URL
+ 
+cd CBSERP_System-main
 
 2. Configure MongoDB Atlas
 
@@ -71,13 +72,18 @@ Make sure you have the following installed:
 3. Configure Backend
 
 - Navigate to the backend directory:
--- cd backend
+
+cd backend
+
 npm install
 - Create a .env file inside the backend folder.
 - Add the required environment variables:
--- PORT=5000
--- MONGO_URI=your_mongodb_atlas_connection_string
--- JWT_SECRET=your_secret_key
+
+PORT=5000
+
+MONGO_URI=your_mongodb_atlas_connection_string
+
+JWT_SECRET=your_secret_key
 
 Replace the placeholder values with your actual configuration. Use the exact variable names expected by the application.
 
@@ -87,7 +93,7 @@ npm start
 
 5. Configure and Start Frontend
 
-Open a new terminal:
+- Open a new terminal:
 
 cd frontend
 npm install
@@ -95,7 +101,7 @@ npm run dev
 
 6. Access the Application
 
-Open the local URL displayed by Vite in your browser.
+- Open the local URL displayed by Vite in your browser.
 
 The frontend and backend will run locally, while MongoDB Atlas will host the database.
 
